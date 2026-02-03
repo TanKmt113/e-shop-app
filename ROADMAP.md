@@ -1,101 +1,88 @@
-# 🗺️ Roadmap: Lập Trình Website Bán Hàng
+# 🗺️ Roadmap: Lập Trình Website Bán Hàng với Vue 3
 
 ## 📋 Mục lục
-- [Giai đoạn 1: Nền tảng Cơ bản](#giai-đoạn-1-nền-tảng-cơ-bản)
-- [Giai đoạn 2: Frontend Development](#giai-đoạn-2-frontend-development)
-- [Giai đoạn 3: Backend Development](#giai-đoạn-3-backend-development)
-- [Giai đoạn 4: Database & API](#giai-đoạn-4-database--api)
-- [Giai đoạn 5: Xây dựng E-Commerce](#giai-đoạn-5-xây-dựng-e-commerce)
-- [Giai đoạn 6: Tính năng Nâng cao](#giai-đoạn-6-tính-năng-nâng-cao)
-- [Giai đoạn 7: Deployment & DevOps](#giai-đoạn-7-deployment--devops)
-- [Giai đoạn 8: Bảo mật & Tối ưu](#giai-đoạn-8-bảo-mật--tối-ưu)
+- [Giai đoạn 1: Vue 3 Essentials](#giai-đoạn-1-vue-3-essentials)
+- [Giai đoạn 2: Build E-Commerce Frontend](#giai-đoạn-2-build-e-commerce-frontend)
+- [Giai đoạn 3: Backend & API](#giai-đoạn-3-backend--api)
+- [Giai đoạn 4: Integration & Features](#giai-đoạn-4-integration--features)
+- [Giai đoạn 5: Deploy & Production](#giai-đoạn-5-deploy--production)
 
 ---
 
-## Giai đoạn 1: Nền tảng Cơ bản
-**⏱️ Thời gian: 4-6 tuần**
+## Giai đoạn 1: Vue 3 Essentials
+**⏱️ Thời gian: 2-3 tuần**
 
-### 1.1 HTML & CSS
-- [ ] **HTML5 Cơ bản** (1 tuần)
-  - Cấu trúc HTML document
-  - Semantic HTML (header, nav, main, footer, article, section)
-  - Forms và validation
-  - Tables và lists
-  - Meta tags và SEO basics
+### 1.1 Vue 3 Core (Composition API)
+- [ ] **Setup & Basics** (3-4 ngày)
+  - Vite + Vue 3 project setup
+  - `<script setup>` syntax
+  - ref() và reactive()
+  - Template syntax (v-bind, v-model, v-if, v-for)
+  - Event handling (@click, @submit)
 
-- [ ] **CSS3 & Styling** (2 tuần)
-  - CSS Selectors và Specificity
-  - Box Model, Flexbox, Grid
-  - Responsive Design (Media Queries)
-  - CSS Variables và Custom Properties
-  - Animations và Transitions
-  - CSS Frameworks cơ bản (Bootstrap/Tailwind)
+- [ ] **Components & Composables** (4-5 ngày)
+  - Component structure với `<script setup>`
+  - Props và Emits
+  - defineProps(), defineEmits()
+  - Slots cơ bản
+  - Tạo composables (useCart, useAuth)
 
-### 1.2 JavaScript Cơ bản
-- [ ] **JavaScript Fundamentals** (2-3 tuần)
-  - Variables, Data Types, Operators
-  - Functions, Arrow Functions
-  - Arrays và Array Methods (map, filter, reduce)
-  - Objects và Destructuring
-  - DOM Manipulation
-  - Event Handling
-  - Async/Await và Promises
-  - Fetch API
+- [ ] **Vue Router** (3-4 ngày)
+  - Route setup cơ bản
+  - Dynamic routes (:id)
+  - Navigation guards
+  - Nested routes (Layout pattern)
 
-**🎯 Dự án thực hành:**
-- Landing page bán hàng tĩnh
-- Product card component với HTML/CSS
-- Form validation với JavaScript
+- [ ] **State & UI Library** (3-4 ngày)
+  - Reactive state management
+  - PrimeVue setup và components
+  - Icons (PrimeIcons)
+  - Responsive layout
+
+**🎯 Mini Project:** Product Listing + Cart với Vue 3
 
 ---
 
-## Giai đoạn 2: Frontend Development
-**⏱️ Thời gian: 6-8 tuần**
+## Giai đoạn 2: Build E-Commerce Frontend
+**⏱️ Thời gian: 3-4 tuần**
 
-### 2.1 Vue.js Framework
-- [ ] **Vue 3 Basics** (2 tuần)
-  - Vue Instance và Lifecycle
-  - Template Syntax
-  - Data Binding (v-bind, v-model)
-  - Directives (v-if, v-for, v-show)
-  - Event Handling (v-on)
-  - Computed Properties và Watchers
-  - Methods vs Computed
+### 2.1 Storefront Pages
+- [ ] **Homepage** (2-3 ngày)
+  - Hero section
+  - Featured products
+  - Categories grid
+  - Responsive layout
 
-- [ ] **Vue Components** (2 tuần)
-  - Component Structure
-  - Props và Custom Events
-  - Slots và Named Slots
-  - Component Communication
-  - Composition API vs Options API
-  - Script Setup
-  - Composables
+- [ ] **Products** (3-4 ngày)
+  - Product listing với grid
+  - Search & filters
+  - Product detail page
+  - Image gallery
 
-- [ ] **Vue Router** (1 tuần)
-  - Route Configuration
-  - Dynamic Routes
-  - Nested Routes
-  - Navigation Guards
-  - Route Meta Fields
-  - Programmatic Navigation
+- [ ] **Shopping Flow** (4-5 ngày)
+  - Cart page (add, remove, update quantity)
+  - Cart composable (useCart)
+  - LocalStorage persistence
+  - Checkout form
+  - Order summary
 
-- [ ] **State Management** (1 tuần)
-  - Pinia/Vuex basics
-  - Store setup
-  - State, Getters, Actions
-  - Module organization
-  - Composables cho state management
+### 2.2 Admin Panel
+- [ ] **Dashboard** (2 ngày)
+  - Statistics cards
+  - Recent orders table
+  - Charts cơ bản
 
-- [ ] **UI Libraries** (1-2 tuần)
-  - PrimeVue/Vuetify/Element Plus
-  - Component integration
-  - Theme customization
-  - Icons và Typography
+- [ ] **Product Management** (3-4 ngày)
+  - Product CRUD với PrimeVue DataTable
+  - Form validation
+  - Image preview
 
-**🎯 Dự án thực hành:**
-- Todo App với Vue
-- Product Catalog với routing
-- Shopping Cart với state management
+- [ ] **Order Management** (2-3 ngày)
+  - Order list với filters
+  - Order status updates
+  - Order details modal
+
+**🎯 Main Project:** Complete Frontend với mock data
 
 ---
 
@@ -112,271 +99,120 @@
 
 - [ ] **Express.js** (2 tuần)
   - Express setup và routing
-  - Middleware concept
-  - Request/Response handling
+  - Middleware concept& API
+**⏱️ Thời gian: 3-4 tuần**
+
+### 3.1 Node.js + Express API
+- [ ] **Express Setup** (2-3 ngày)
+  - Express project init
+  - REST API routes (GET, POST, PUT, DELETE)
+  - Middleware basics
   - Error handling
-  - RESTful API design
-  - Query parameters và Path parameters
+  - CORS setup
 
-- [ ] **Authentication & Authorization** (2 tuần)
-  - JWT (JSON Web Tokens)
-  - Bcrypt password hashing
-  - Session management
-  - OAuth 2.0 basics
-  - Role-based access control (RBAC)
-
-**🎯 Dự án thực hành:**
-- REST API cho blog
-- Authentication system
-- User management API
-
----
-
-## Giai đoạn 4: Database & API
-**⏱️ Thời gian: 4-6 tuần**
-
-### 4.1 SQL Database
-- [ ] **PostgreSQL/MySQL** (2 tuần)
-  - Database design principles
-  - Tables, Columns, Data Types
-  - Primary Keys, Foreign Keys
-  - Relationships (One-to-One, One-to-Many, Many-to-Many)
-  - Indexes và Performance
-  - Joins và Subqueries
-  - Transactions
-
-### 4.2 ORM & Query Builders
-- [ ] **Prisma/Sequelize** (1 tuần)
-  - Schema definition
+- [ ] **Database với Prisma** (4-5 ngày)
+  - PostgreSQL/MySQL setup
+  - Prisma schema (Products, Orders, Users)
   - Migrations
   - CRUD operations
   - Relations
-  - Query optimization
 
-### 4.3 NoSQL (Optional)
-- [ ] **MongoDB** (1 tuần)
-  - Document-based structure
-  - Collections và Documents
-  - Mongoose ODM
-  - Aggregation Pipeline
+- [ ] **Authentication** (3-4 ngày)
+  - JWT tokens
+  - Bcrypt password hashing
+  - Login/Register endpoints
+  - Protected routes
+  - Role-based access (Admin/User)
 
-### 4.4 API Development
-- [ ] **RESTful API Best Practices** (1-2 tuần)
-  - API versioning
-  - Status codes
-  - Error responses
-  - Pagination
-  - Filtering và Sorting
-  - API documentation (Swagger/OpenAPI)
+- [ ] **API Endpoints** (4-5 ngày)
+  - Products API (CRUD)
+  - Orders API
+  - Cart API
+  - User profile API
+  - Admin APIs
 
-**🎯 Dự án thực hành:**
-- Product Management API
-- User & Order system database
-- Complete REST API với authentication
+**🎯 Project:** REST API hoàn chỉnh cho E-Commerce
 
 ---
 
-## Giai đoạn 5: Xây dựng E-Commerce
-**⏱️ Thời gian: 8-12 tuần**
+## Giai đoạn 4: Integration & Features
+**⏱️ Thời gian: 3-4 tuần**
 
-### 5.1 Core Features - Storefront
-- [ ] **Product Management** (2 tuần)
-  - Product listing với pagination
-  - Product details page
-  - Category filtering
-  - Search functionality
-  - Product variants (size, color)
-  - Image galleries
+### 4.1 Frontend-Backend Integration
+- [ ] **Connect APIs** (3-4 ngày)
+  - Axios/Fetch setup
+  - API service layer
+  - Error handling
+  - Loading states
+  - Toast notifications
 
-- [ ] **Shopping Cart** (1 tuần)
-  - Add/Remove items
-  - Update quantities
-  - Cart persistence (localStorage/session)
-  - Cart total calculation
-  - Discount codes
+- [ ] **Authentication Flow** (2-3 ngày)
+  - Login/Register forms
+  - Token storage (localStorage)
+  - Auth composable (useAuth)
+  - Protected routes
+  - Auto-redirect
 
-- [ ] **Checkout Process** (2 tuần)
-  - Multi-step checkout
-  - Shipping information form
-  - Payment method selection
-  - Order summary
+- [ ] **Real Data Integration** (4-5 ngày)
+  - Products từ database
+  - Cart sync với backend
+  - Order creation
+  - User profile management
+
+### 4.2 Essential Features
+- [ ] **Image Upload** (2-3 ngày)
+  - Multer/Cloudinary
+  - Upload component
+  - Preview images
+
+- [ ] **Payment Integration** (3-4 ngày)
+  - Stripe/VNPay setup
+  - Payment flow
   - Order confirmation
 
-- [ ] **User Account** (2 tuần)
-  - User registration/login
-  - Profile management
-  - Order history
-  - Wishlist
-  - Address book
-
-### 5.2 Admin Panel
-- [ ] **Dashboard** (1 tuần)
-  - Sales statistics
-  - Order overview
-  - Revenue charts
-  - Inventory alerts
-
-- [ ] **Product Management** (2 tuần)
-  - CRUD operations cho products
-  - Image upload
-  - Inventory management
-  - Category management
-  - Product variants management
-
-- [ ] **Order Management** (1 tuần)
-  - Order list với filters
-  - Order status updates
-  - Order details view
-  - Invoice generation
-
-- [ ] **Customer Management** (1 tuần)
-  - Customer list
-  - Customer details
-  - Order history per customer
-  - Customer analytics
-
-**🎯 Dự án thực hành:**
-- Complete E-Commerce MVP
-- Admin dashboard với basic features
-
----
-
-## Giai đoạn 6: Tính năng Nâng cao
-**⏱️ Thời gian: 6-8 tuần**
-
-### 6.1 Payment Integration
-- [ ] **Payment Gateways** (2 tuần)
-  - Stripe integration
-  - PayPal integration
-  - VNPay/MoMo (for Vietnam)
-  - Payment webhooks
-  - Refund handling
-
-### 6.2 Email & Notifications
-- [ ] **Email System** (1 tuần)
+- [ ] **Email Notifications** (2 ngày)
   - Nodemailer setup
-  - Email templates
-  - Order confirmation emails
-  - Password reset emails
-  - Newsletter system
+  - Order confirmation email
+  - Welcome email
 
-### 6.3 File Upload & Media
-- [ ] **Image Handling** (1 tuần)
-  - Multer middleware
-  - Image optimization
-  - Cloud storage (AWS S3, Cloudinary)
-  - Multiple image upload
-
-### 6.4 Advanced Features
-- [ ] **Search & Filtering** (1 tuần)
-  - Full-text search
-  - Advanced filters
-  - Sort options
-  - Elasticsearch (optional)
-
-- [ ] **Reviews & Ratings** (1 tuần)
-  - Product reviews
-  - Rating system
-  - Review moderation
-
-- [ ] **Inventory Management** (1 tuần)
-  - Stock tracking
-  - Low stock alerts
-  - Reorder points
-  - Inventory reports
-
-- [ ] **Analytics** (1 tuần)
-  - Google Analytics integration
-  - Custom event tracking
-  - Conversion tracking
-  - Sales reports
-
-**🎯 Dự án thực hành:**
-- Complete payment flow
-- Email notification system
-- Product review system
+**🎯 Project:** Full-stack E-Commerce hoàn chỉnh
 
 ---
 
-## Giai đoạn 7: Deployment & DevOps
-**⏱️ Thời gian: 3-4 tuần**
+## Giai đoạn 5: Deploy & Production
+**⏱️ Thời gian: 1-2 tuần**
 
-### 7.1 Version Control
-- [ ] **Git & GitHub** (1 tuần)
-  - Git basics
-  - Branching strategies
-  - Pull requests
-  - Merge conflicts
-  - GitHub Actions basics
-
-### 7.2 Deployment
-- [ ] **Hosting & Deployment** (2 tuần)
-  - Frontend deployment (Vercel, Netlify)
-  - Backend deployment (Heroku, Railway, DigitalOcean)
-  - Database hosting (Supabase, PlanetScale)
+### 5.1 Deployment
+- [ ] **Frontend Deploy** (1-2 ngày)
+  - Vercel/Netlify deployment
   - Environment variables
-  - Domain & DNS setup
-  - SSL certificates
-
-### 7.3 CI/CD
-- [ ] **Continuous Integration** (1 tuần)
-  - GitHub Actions workflows
-  - Automated testing
-  - Automated deployment
   - Build optimization
 
-**🎯 Dự án thực hành:**
-- Deploy full-stack app
-- Setup CI/CD pipeline
+- [ ] **Backend Deploy** (2-3 ngày)
+  - Railway/Render deployment
+  - Database hosting (Supabase/Neon)
+  - Environment config
+  - SSL/HTTPS
 
----
+- [ ] **Domain & Final Setup** (1-2 ngày)
+  - Custom domain
+  - DNS configuration
+  - Production testing
 
-## Giai đoạn 8: Bảo mật & Tối ưu
-**⏱️ Thời gian: 3-4 tuần**
-
-### 8.1 Security
-- [ ] **Web Security** (2 tuần)
-  - XSS prevention
-  - CSRF protection
-  - SQL Injection prevention
-  - Rate limiting
-  - Input validation
-  - HTTPS/SSL
-  - Security headers
-  - OWASP Top 10
-
-### 8.2 Performance Optimization
-- [ ] **Frontend Performance** (1 tuần)
-  - Code splitting
-  - Lazy loading
+### 5.2 Optimization (Optional)
+- [ ] **Performance** (2-3 ngày)
+  - Lazy loading routes
   - Image optimization
-  - Caching strategies
-  - Bundle size optimization
-  - Lighthouse optimization
+  - API caching
+  - Lighthouse score
 
-- [ ] **Backend Performance** (1 tuần)
-  - Database query optimization
-  - Caching (Redis)
-  - Load balancing
-  - CDN integration
-  - API response optimization
+- [ ] **Security** (1-2 ngày)
+  - Input validation
+  - Rate limiting
+  - Security headers
+  - HTTPS only
 
-**🎯 Dự án thực hành:**
-- Security audit của app
-- Performance optimization project
-
----
-
-## 📚 Tài nguyên học tập
-
-### Documentation
-- [Vue.js Official Docs](https://vuejs.org/)
-- [Node.js Docs](https://nodejs.org/)
-- [Express.js Docs](https://expressjs.com/)
-- [Prisma Docs](https://www.prisma.io/)
-- [MDN Web Docs](https://developer.mozilla.org/)
-
-### Courses & Tutorials
+**🎯 Final Project:** Production-ready E-Commerce website
 - Vue Mastery
 - Udemy: The Complete Web Developer Bootcamp
 - FreeCodeCamp
@@ -480,3 +316,107 @@
 **🎓 Remember**: Học lập trình là một hành trình dài. Đừng vội vàng, hãy tập trung vào việc hiểu sâu từng concept. Practice makes perfect!
 
 **Good luck on your coding journey! 🚀💻**
+Vue 3 Resources
+
+### Essential Docs
+- [Vue 3 Official Docs](https://vuejs.org/) - Composition API
+- [PrimeVue Components](https://primevue.org/)
+- [Vite Guide](https://vitejs.dev/)
+- [Prisma Documentation](https://www.prisma.io/)
+
+### Video Tutorials
+- Vue 3 Composition API (YouTube)
+- Building E-Commerce with Vue 3
+- Prisma Crash Course
+
+---
+
+## 💡 Learning Strategy
+
+### Weekly Plan
+- **Tuần 1-3:** Vue 3 basics + build UI components
+- **Tuần 4-7:** Complete storefront + admin frontend
+- **Tuần 8-11:** Backend API + database + auth
+- **Tuần 12-15:** Integration + payment + email
+- **Tuần 16-17:** Deploy + testing + optimization
+
+### Daily Routine
+- 📖 30 phút: Đọc docs/xem video
+- 💻 2-3 giờ: Code project
+- 🔍 30 phút: Debug/review code
+- 📝 15 phút: Note lại những gì học được
+
+---
+
+## 🎯 Key Features Checklist
+
+### Storefront (User-facing)
+- [ ] Homepage với featured products
+- [ ] Product listing + filters + search
+- [ ] Product detail page
+- [ ] Shopping cart (add/remove/update)
+- [ ] User authentication (login/register)
+- [ ] Checkout flow
+- [ ] Order confirmation
+- [ ] User profile + order history
+
+### Admin Panel
+- [ ] Login authentication
+- [ ] Dashboard với statistics
+- [ ] Product management (CRUD)
+- [ ] Order management
+- [ ] Customer list
+- [ ] Sales reports
+
+### Technical
+- [ ] Vue 3 Composition API (`<script setup>`)
+- [ ] Vue Router với layouts
+- [ ] Composables (useCart, useAuth)
+- [ ] PrimeVue components
+- [ ] REST API (Express + Prisma)
+- [ ] JWT authentication
+- [ ] Image upload
+- [ ] Payment gateway
+- [ ] Email notifications
+- [ ] Deployed to production
+
+---
+
+## 📊 Timeline Overview
+
+| Giai đoạn | Thời gian | Focus |
+|-----------|-----------|-------|
+| 1. Vue 3 Essentials | 2-3 tuần | ⚡ Composition API, Components |
+| 2. E-Commerce Frontend | 3-4 tuần | 🎨 Storefront + Admin UI |
+| 3. Backend & API | 3-4 tuần | 🔧 Express + Prisma + Auth |
+| 4. Integration & Features | 3-4 tuần | 🔗 API + Payment + Email |
+| 5. Deploy & Production | 1-2 tuần | 🚀 Live Website |
+| **TỔNG CỘNG** | **12-17 tuần** | **(3-4 tháng)** |
+
+---
+
+## 🚀 Quick Start Tips
+
+1. **Setup ngay:** `npm create vite@latest my-shop -- --template vue`
+2. **Install PrimeVue:** `npm install primevue primeicons`
+3. **Code daily:** Ít nhất 2 giờ mỗi ngày
+4. **Build real features:** Không chỉ follow tutorial
+5. **Google khi stuck:** Stack Overflow là bạn
+6. **Deploy sớm:** Test trên production từ sớm
+7. **Keep it simple:** Start MVP, add features sau
+
+---
+
+## 📝 Progress Tracker
+
+- [ ] ✅ Giai đoạn 1: Vue 3 Essentials (2-3 tuần)
+- [ ] 🎨 Giai đoạn 2: E-Commerce Frontend (3-4 tuần)  
+- [ ] 🔧 Giai đoạn 3: Backend & API (3-4 tuần)
+- [ ] 🔗 Giai đoạn 4: Integration & Features (3-4 tuần)
+- [ ] 🚀 Giai đoạn 5: Deploy & Production (1-2 tuần)
+
+**Target:** Website bán hàng hoàn chỉnh trong 3-4 tháng!
+
+---
+
+**💪 You got this!** Focus on building, learning by doing. Đừng overthink, just code! 🚀
